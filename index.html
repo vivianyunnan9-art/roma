@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كل سنة وإنتي معايا — إلى روما ✨</title>
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Bootstrap 5 RTL -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- نجوم خفيفة في الخلفية -->
+  <div class="bg-sparkles" aria-hidden="true">
+    <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+  </div>
+
+  <!-- =========================================================
+       الشاشة الأولى: تظهر لوحدها في البداية في منتصف الشاشة
+  ========================================================= -->
+  <section id="welcomeScreen" class="welcome-fullscreen">
+    <div class="hero-card-box mx-auto shadow-lg">
+      <div class="hero-cake-banner">
+        <svg viewBox="0 0 400 220" class="cake-illustration" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="bgGlow" cx="50%" cy="50%" r="65%">
+              <stop offset="0%" stop-color="#c99ad9" />
+              <stop offset="100%" stop-color="#8b5aa6" />
+            </radialGradient>
+            <linearGradient id="cakeBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f9a8c9" />
+              <stop offset="100%" stop-color="#e472a0" />
+            </linearGradient>
+            <linearGradient id="goldStand" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#b88438" />
+              <stop offset="50%" stop-color="#f6d58e" />
+              <stop offset="100%" stop-color="#a87228" />
+            </linearGradient>
+          </defs>
+          <rect width="400" height="220" fill="url(#bgGlow)" />
+          <path d="M40,30 Q60,55 35,80 T45,130" stroke="#f7d6e6" stroke-width="4" fill="none" stroke-linecap="round" />
+          <path d="M355,25 Q335,55 360,85 T345,140" stroke="#f3c66f" stroke-width="4" fill="none" stroke-linecap="round" />
+          <circle cx="80" cy="45" r="4" fill="#ffe6f0" />
+          <circle cx="320" cy="50" r="5" fill="#ffd98e" />
+          <path d="M185,172 L215,172 L225,202 L175,202 Z" fill="url(#goldStand)" />
+          <ellipse cx="200" cy="204" rx="48" ry="8" fill="url(#goldStand)" />
+          <ellipse cx="200" cy="172" rx="108" ry="12" fill="url(#goldStand)" />
+          <rect x="112" y="102" width="176" height="68" rx="14" fill="url(#cakeBody)" />
+          <ellipse cx="200" cy="102" rx="88" ry="14" fill="#ffc2db" />
+          <path d="M112,112 Q126,125 140,112 Q154,125 168,112 Q182,125 196,112 Q210,125 224,112 Q238,125 252,112 Q266,125 288,112" stroke="#ffe5f0" stroke-width="6" fill="none" stroke-linecap="round" />
+          <circle cx="145" cy="138" r="3" fill="#fff5fa" />
+          <circle cx="180" cy="145" r="3" fill="#fff5fa" />
+          <circle cx="220" cy="140" r="3" fill="#fff5fa" />
+          <circle cx="255" cy="135" r="3" fill="#fff5fa" />
+          <g transform="translate(252, 146)">
+            <circle cx="0" cy="-7" r="7" fill="#9b4dca" />
+            <circle cx="7" cy="0" r="7" fill="#b366e0" />
+            <circle cx="0" cy="7" r="7" fill="#8438b2" />
+            <circle cx="-7" cy="0" r="7" fill="#a654d6" />
+            <circle cx="0" cy="0" r="4" fill="#ffd166" />
+          </g>
+          <g fill="#fff0f6">
+            <rect x="148" y="64" width="7" height="36" rx="3" />
+            <rect x="172" y="60" width="7" height="40" rx="3" />
+            <rect x="196" y="58" width="7" height="42" rx="3" />
+            <rect x="220" y="60" width="7" height="40" rx="3" />
+            <rect x="244" y="64" width="7" height="36" rx="3" />
+          </g>
+          <g fill="#ffcf56">
+            <ellipse cx="151.5" cy="54" rx="4" ry="8" />
+            <ellipse cx="175.5" cy="50" rx="4" ry="8" />
+            <ellipse cx="199.5" cy="48" rx="4" ry="8" />
+            <ellipse cx="223.5" cy="50" rx="4" ry="8" />
+            <ellipse cx="247.5" cy="54" rx="4" ry="8" />
+          </g>
+        </svg>
+      </div>
+      <div class="hero-card-body text-center p-4 p-md-5">
+        <p class="hero-small-tag mb-2">أمنية عيد ميلاد</p>
+        <h1 class="hero-main-title fw-bold mb-2">كل سنة وإنتي معايا</h1>
+        <p class="hero-to-name mb-4">إلى روما ✨</p>
+        <button id="openGiftBtn" class="btn btn-purple-pill px-5 py-2 fs-5 fw-bold">
+          افتحي الهدية 🎁
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       الشاشة الثانية: باقي الأقسام بالترتيب الجديد
+  ========================================================= -->
+  <main id="surpriseContent" class="container py-4 py-md-5 main-wrapper d-none">
+
+    <!-- 1. أول قسم: الصور وسكاشن الصور (تبدأ بصورتها هي وباباها) -->
+    <section id="memoriesGallery" class="glass-panel p-4 p-md-5 mb-5">
+      <h2 class="section-title fw-bold text-center mb-2">صور من حكايتنا</h2>
+      <p class="section-subtitle text-center mb-4">ذكرياتنا الحلوة متقسمة لأجمل لحظاتنا</p>
+
+      <!-- أزرار سكاشن الصور -->
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" id="filterButtons">
+        <button class="btn purple-filter-btn active" data-filter="all">الكل</button>
+        <button class="btn purple-filter-btn" data-filter="family">العيلة والسند 👨‍👩‍👧‍👦</button>
+        <button class="btn purple-filter-btn" data-filter="star">صاحبه العيد ✨</button>
+        <button class="btn purple-filter-btn" data-filter="friends">صديقة عمري👯‍♀️</button>
+        <button class="btn purple-filter-btn" data-filter="couple"> انتي وديفيد💍</button>
+      </div>
+
+      <!-- شبكة الصور بإطارات لافندر -->
+      <div class="row g-3" id="galleryGrid"></div>
+    </section>
+
+    <!-- 2. تاني قسم: بقالنا قد إيه سوا (6 سنين من 2020 بالأيام والساعات والدقائق والثواني) -->
+    <section class="glass-panel p-4 p-md-5 mb-5 text-center">
+      <h2 class="section-title fw-bold mb-2">بقالنا قد إيه سوا</h2>
+      <p class="fw-bold fs-5 text-light mb-4">بقالنا من ٢٠٢٠ سوا (٦ سنين من أحلى أيام العمر) ✨</p>
+
+      <div class="counter-white-box mx-auto mb-3">
+        <div class="row g-2 g-md-3">
+          <div class="col-3">
+            <div class="counter-unit">
+              <span class="counter-num" id="cntDays">2191</span>
+              <span class="counter-lbl">يوم</span>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="counter-unit">
+              <span class="counter-num" id="cntHours">0</span>
+              <span class="counter-lbl">ساعة</span>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="counter-unit">
+              <span class="counter-num" id="cntMinutes">0</span>
+              <span class="counter-lbl">دقيقة</span>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="counter-unit">
+              <span class="counter-num" id="cntSeconds">0</span>
+              <span class="counter-lbl">ثانية</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="section-subtitle mb-0">كل ثانية بتعدي بتكون ذكرى حلوة معاكي</p>
+    </section>
+
+    <!-- 3. تالت قسم: كلمات ليكِ (الرسالة الجديدة فقط) -->
+    <section class="glass-panel p-4 p-md-5 mb-5 text-center">
+      <h2 class="section-title fw-bold mb-4">كلمات ليكِ</h2>
+
+      <div class="long-letter-card mx-auto p-4 p-md-5 text-center">
+        <div class="long-letter-text mb-4">
+          <p class="mb-3">كل سنة وأنتِ طيبة يا روما يا حبيبة قلبي، ويا رب تكون سنة حلوة عليكي زي قلبك ❤️</p>
+          <p class="mb-3">النهاردة مش مجرد يوم عادي، ده عيد ميلاد أختي وصاحبتي اللي دايماً منورة حياتنا بضحكتها وطيبتها ودمك الخفيف وديما فرفوشه</p>
+          <p class="mb-3">حبيت أجمع لكِ هنا شريط طويل من أحلى ذكرياتنا وكل الناس اللي بيحبوكي</p>
+          <p class="mb-3">خطوة بخطوة، ضحكة بضحكة، من أول عيلتك وسندك، لخطيبك وشريك عمرك، ولحد كل لحظة ومغامرة عشناها سوا وما زلنا بنعيشها.</p>
+          <p class="mb-3">ربنا يسعد أيامك الجاية ويفرح قلبك بكل اللي بتتمنيه وتفضلي دايماً الضحكة الحلوة اللي بتجمعنا</p>
+          <p class="mb-0">بحبك جداً يا أحلى روما في الدنيا وعقبال ١٠٠ سنة وأحنا سوا والسنه الجايه نحتفل بيكي ف كنيستك الصغيره</p>
+        </div>
+        <div class="fw-bold fs-5 text-purple-dark mb-3">من فيفيان ✨</div>
+        <a href="#candlesSection" class="btn btn-purple-pill px-4 py-2 fw-bold">
+          انزلي اطفي الشمعة 🎂
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. رابع قسم: صور من حكايتنا (مختارات) -->
+    <section class="glass-panel p-4 p-md-5 mb-5 text-center">
+      <h2 class="section-title fw-bold mb-2">لقطات من حكايتنا</h2>
+      <p class="section-subtitle mb-4">لقطات بتحكي ضحكتنا وعشرتنا</p>
+      <div class="row g-3" id="highlightsGrid"></div>
+    </section>
+
+    <!-- 5. آخر قسم: اطفي الشمعة وافتحي الهدايا (15 هدية موحدة كل هدية جواها 5 صور مختلفة) -->
+    <section id="candlesSection" class="glass-panel p-4 p-md-5 mb-5 text-center">
+      <h2 class="section-title fw-bold mb-2">اطفي الشمعة</h2>
+      <p class="section-subtitle mb-4">اطفي الشمع وافتحي علب الهدايا — كل هدية جواها 5 صور مختلفة 🎁</p>
+
+      <div class="interactive-cake-box mx-auto mb-4">
+        <div class="candles-row" id="candlesContainer">
+          <button class="candle-item lit" data-index="0" title="اضغطي لإطفاء الشمعة">
+            <span class="flame"></span>
+            <span class="wick"></span>
+            <span class="stick"></span>
+          </button>
+          <button class="candle-item lit" data-index="1" title="اضغطي لإطفاء الشمعة">
+            <span class="flame"></span>
+            <span class="wick"></span>
+            <span class="stick"></span>
+          </button>
+          <button class="candle-item lit" data-index="2" title="اضغطي لإطفاء الشمعة">
+            <span class="flame"></span>
+            <span class="wick"></span>
+            <span class="stick"></span>
+          </button>
+          <button class="candle-item lit" data-index="3" title="اضغطي لإطفاء الشمعة">
+            <span class="flame"></span>
+            <span class="wick"></span>
+            <span class="stick"></span>
+          </button>
+          <button class="candle-item lit" data-index="4" title="اضغطي لإطفاء الشمعة">
+            <span class="flame"></span>
+            <span class="wick"></span>
+            <span class="stick"></span>
+          </button>
+        </div>
+        <div class="cake-top-layer"></div>
+        <div class="cake-bottom-layer"></div>
+        <div class="cake-gold-plate"></div>
+      </div>
+
+      <p id="candleStatusText" class="candle-status fw-semibold mb-4">
+        اضغطي على كل شمعة عشان تطفيها ✨ (متبقي 5 شمعات)
+      </p>
+
+      <!-- 15 علبة هدايا موحدة -->
+      <div class="gifts-grid mx-auto" id="giftsGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- زرار الموسيقى العائم -->
+  <button id="floatingMusicBtn" class="floating-music-pill shadow-lg d-none">
+    <span id="musicBtnText">♫ شغّل الموسيقى</span>
+  </button>
+
+  <!-- مشغل الصوت المحلي (حطي ملف الأغنية جنب index.html باسم song.mp3) -->
+  <audio id="bgMusic" src="song.mpeg" preload="auto" loop></audio>
+
+  <!-- نافذة عرض الصور والهدايا (Modal) -->
+  <div class="modal fade" id="photoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content lavender-modal p-3 p-md-4 border-0 shadow-lg">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <button type="button" class="btn btn-purple-pill px-4 py-1 fw-bold" data-bs-dismiss="modal">
+            إغلاق
+          </button>
+          <span id="modalTitleBadge" class="fw-bold text-purple-dark"></span>
+        </div>
+        <div class="modal-img-frame mb-3">
+          <img id="modalImage" src="" alt="صورة من حكايتنا" class="img-fluid rounded-4" />
+        </div>
+        <div class="d-flex justify-content-between align-items-center pt-1">
+          <button type="button" id="prevPhotoBtn" class="btn btn-lavender-soft px-3 py-2 fw-bold">
+            الصورة اللي فاتت
+          </button>
+          <span id="modalCounter" class="fw-bold text-purple-dark">1 / 5</span>
+          <button type="button" id="nextPhotoBtn" class="btn btn-purple-pill px-3 py-2 fw-bold">
+            الصورة الجاية
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

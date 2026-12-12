@@ -1,0 +1,392 @@
+:root {
+  --bg-deep-purple: #261136;
+  --panel-bg: rgba(56, 28, 79, 0.55);
+  --panel-border: rgba(216, 180, 232, 0.22);
+  --lavender-card: #f5eaf8;
+  --lavender-soft: #e2c9ec;
+  --purple-btn: #7d32a8;
+  --purple-btn-hover: #65238b;
+  --text-light: #fdf8ff;
+  --text-lavender: #dec8e8;
+  --text-dark-purple: #43185c;
+}
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: radial-gradient(circle at top, #3b1c54 0%, var(--bg-deep-purple) 65%, #1d0c29 100%);
+  color: var(--text-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.bg-sparkles span {
+  position: fixed;
+  color: rgba(242, 214, 255, 0.35);
+  font-size: 1.1rem;
+  pointer-events: none;
+  z-index: 0;
+}
+.bg-sparkles span:nth-child(1) { top: 8%; right: 12%; }
+.bg-sparkles span:nth-child(2) { top: 22%; left: 10%; }
+.bg-sparkles span:nth-child(3) { top: 45%; right: 6%; }
+.bg-sparkles span:nth-child(4) { top: 62%; left: 14%; }
+.bg-sparkles span:nth-child(5) { top: 80%; right: 15%; }
+.bg-sparkles span:nth-child(6) { top: 90%; left: 8%; }
+
+/* الشاشة الأولى في منتصف الشاشة */
+.welcome-fullscreen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.main-wrapper {
+  max-width: 720px;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 90px !important;
+}
+
+/* الأزرار البنفسجي */
+.btn-purple-pill {
+  background-color: var(--purple-btn);
+  color: #ffffff;
+  border: none;
+  border-radius: 50rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-purple-pill:hover {
+  background-color: var(--purple-btn-hover);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-lavender-soft {
+  background-color: var(--lavender-soft);
+  color: var(--text-dark-purple);
+  border: none;
+  border-radius: 50rem;
+}
+
+.btn-lavender-soft:hover {
+  background-color: #d3b2e0;
+  color: var(--text-dark-purple);
+}
+
+.text-purple-dark {
+  color: var(--text-dark-purple);
+}
+
+/* كارت أمنية عيد الميلاد */
+.hero-card-box {
+  background-color: var(--lavender-card);
+  border-radius: 1.75rem;
+  overflow: hidden;
+  width: 100%;
+  max-width: 440px;
+}
+
+.hero-cake-banner {
+  width: 100%;
+  background: #9c6bb5;
+}
+
+.cake-illustration {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-small-tag {
+  color: #7c4d96;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.hero-main-title {
+  color: var(--text-dark-purple);
+  font-size: 2rem;
+}
+
+.hero-to-name {
+  color: #6b3b85;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* الحاويات الزجاجية للأقسام */
+.glass-panel {
+  background-color: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 1.75rem;
+  backdrop-filter: blur(8px);
+}
+
+.section-title {
+  color: #ffffff;
+  font-size: 2rem;
+}
+
+.section-subtitle {
+  color: var(--text-lavender);
+  font-size: 1rem;
+}
+
+/* معرض الصور بإطارات لافندر */
+.purple-filter-btn {
+  background-color: rgba(245, 234, 248, 0.14);
+  color: #f4e6fa;
+  border: 1px solid rgba(245, 234, 248, 0.28);
+  border-radius: 50rem;
+  padding: 6px 16px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.purple-filter-btn:hover,
+.purple-filter-btn.active {
+  background-color: var(--purple-btn);
+  color: #ffffff;
+  border-color: var(--purple-btn);
+}
+
+.story-photo-card {
+  background-color: var(--lavender-card);
+  padding: 7px;
+  border-radius: 1.35rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.story-photo-card:hover {
+  transform: translateY(-4px);
+}
+
+.story-photo-inner {
+  width: 100%;
+  height: 230px;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.story-photo-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* عداد بقالنا قد إيه سوا */
+.counter-white-box {
+  background-color: var(--lavender-card);
+  border-radius: 1.5rem;
+  padding: 14px;
+  max-width: 540px;
+}
+
+.counter-unit {
+  background-color: #742c9c;
+  color: #ffffff;
+  border-radius: 1.1rem;
+  padding: 14px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.counter-num {
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.counter-lbl {
+  font-size: 0.9rem;
+  color: #ebd6f5;
+}
+
+/* الرسالة الطويلة */
+.long-letter-card {
+  background-color: var(--lavender-card);
+  color: var(--text-dark-purple);
+  border-radius: 1.75rem;
+  max-width: 580px;
+}
+
+.long-letter-text {
+  font-size: 1.08rem;
+  line-height: 2;
+  font-weight: 600;
+}
+
+/* قسم اطفي الشمعة التفاعلي */
+.interactive-cake-box {
+  background: linear-gradient(180deg, #9f6db8 0%, #8652a1 100%);
+  border-radius: 1.5rem;
+  padding: 28px 20px 22px;
+  max-width: 440px;
+  position: relative;
+}
+
+.candles-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: -4px;
+  position: relative;
+  z-index: 2;
+}
+
+.candle-item {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.candle-item .flame {
+  width: 14px;
+  height: 22px;
+  background: radial-gradient(circle at bottom, #fff7b2 0%, #ffb703 65%, #fb8500 100%);
+  border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+  box-shadow: 0 0 14px #ffd166, 0 0 24px rgba(255, 209, 102, 0.7);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.candle-item.blown .flame {
+  opacity: 0;
+  transform: scale(0.2);
+}
+
+.candle-item .wick {
+  width: 2px;
+  height: 6px;
+  background-color: #3a1c4a;
+}
+
+.candle-item .stick {
+  width: 12px;
+  height: 44px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #fff0f6,
+    #fff0f6 5px,
+    #f48fb1 5px,
+    #f48fb1 10px
+  );
+}
+
+.cake-top-layer {
+  width: 220px;
+  height: 36px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #ffc4dd 0%, #f596be 100%);
+  border-radius: 16px 16px 6px 6px;
+  border-bottom: 5px solid #ffe6f2;
+}
+
+.cake-bottom-layer {
+  width: 260px;
+  height: 56px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #f38bb8 0%, #dc689a 100%);
+  border-radius: 8px 8px 16px 16px;
+}
+
+.cake-gold-plate {
+  width: 295px;
+  height: 12px;
+  margin: 0 auto;
+  background: linear-gradient(90deg, #b88438, #f7d996, #b88438);
+  border-radius: 50rem;
+}
+
+.candle-status {
+  color: #f8e5ff;
+  font-size: 1.05rem;
+}
+
+/* 15 هدية بنفسجي موحدة بدون أي دايرة مختلفة */
+.gifts-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  max-width: 420px;
+}
+
+.gift-circle-btn {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: #7d32a8;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.55rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.gift-circle-btn:hover {
+  transform: scale(1.08);
+  background-color: #933ec4;
+}
+
+.gift-circle-btn.opened {
+  background-color: #521d70;
+  opacity: 0.85;
+}
+
+/* الزرار العائم للموسيقى */
+.floating-music-pill {
+  position: fixed;
+  bottom: 22px;
+  left: 22px;
+  z-index: 1050;
+  background-color: var(--purple-btn);
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  border-radius: 50rem;
+  padding: 12px 24px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.floating-music-pill:hover {
+  background-color: var(--purple-btn-hover);
+  transform: scale(1.04);
+}
+
+/* Modal */
+.lavender-modal {
+  background-color: var(--lavender-card);
+  border-radius: 1.75rem;
+}
+
+.modal-img-frame {
+  width: 100%;
+  height: 440px;
+  background-color: #261136;
+  border-radius: 1.25rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-img-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
